@@ -1,0 +1,1 @@
+# bulgar_lumberjack_config_example
